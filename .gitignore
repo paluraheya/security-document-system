@@ -1,0 +1,6 @@
+private_key.pem
+*.enc
+*.enc.tampered
+*.pkg
+*.pkg.tampered
+.env
