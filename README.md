@@ -1,8 +1,8 @@
 # UAS Data Security and Integrity - Group 2
 
 ## Anggota Kelompok
-- 25031554035 - Ni Putu Prabarajni Kalinda Saraswati
-- 25031554038 - Muhammad Rafi Pratama
+- 25031554035 - Muhammad Rafi Pratama
+- 25031554038 - Ni Putu Prabarajni Kalinda Saraswati
 - 25031554091 - Muhammad Zaki
 - 25031554112 - Hammam Arfiyanto
 
